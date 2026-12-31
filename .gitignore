@@ -1,0 +1,6 @@
+*.plasmoid
+*.bak
+*~
+.DS_Store
+.vscode/
+.idea/

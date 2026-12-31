@@ -1,0 +1,22 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "basti-tech"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Universal glassmorphism hardware & sensor monitor for KDE Plasma 6 with configurable sensors, tabs, per-core equalizer, peak tracking & collapsible pill mode",
+        "Description[de]": "Universelles Glassmorphism Hardware- & Sensor-Widget für KDE Plasma 6 mit konfigurierbaren Sensoren, Tabs, Per-Core-Equalizer, Peak-Tracking & Kompakt-Modus",
+        "FormFactors": [
+            "desktop"
+        ],
+        "Icon": "utilities-system-monitor",
+        "Id": "com.basti.hwmonitor",
+        "License": "MIT",
+        "Name": "HW Monitor Glass",
+        "Version": "2.2.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

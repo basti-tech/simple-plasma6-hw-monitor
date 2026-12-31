@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+
+  <group name="General">
+    <entry name="language" type="Int">
+      <default>0</default>
+    </entry>
+    <entry name="headerTitle" type="String">
+      <default>SYSTEM</default>
+    </entry>
+    <entry name="gpuLabel" type="String">
+      <default></default>
+    </entry>
+    <entry name="bgOpacity" type="Int">
+      <default>72</default>
+    </entry>
+    <entry name="colorTheme" type="Int">
+      <default>0</default>
+    </entry>
+    <entry name="updateIntervalMs" type="Int">
+      <default>1000</default>
+    </entry>
+    <entry name="showCores" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showGraph" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showDisk" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showSensors" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showNetwork" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showDiskIo" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showRamTemp" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showUptime" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showIcons" type="Bool">
+      <default>true</default>
+    </entry>
+  </group>
+
+  <group name="Sensors">
+    <entry name="cpuTempSensor" type="String">
+      <default></default>
+    </entry>
+    <entry name="gpuPrefix" type="String">
+      <default></default>
+    </entry>
+    <entry name="gpuHotspotSensor" type="String">
+      <default></default>
+    </entry>
+    <entry name="gpuMemTempSensor" type="String">
+      <default></default>
+    </entry>
+    <entry name="diskPrefix" type="String">
+      <default></default>
+    </entry>
+    <entry name="nvmeTempSensor" type="String">
+      <default></default>
+    </entry>
+    <entry name="ramTemp1Sensor" type="String">
+      <default></default>
+    </entry>
+    <entry name="ramTemp2Sensor" type="String">
+      <default></default>
+    </entry>
+    <entry name="fanPumpSensor" type="String">
+      <default></default>
+    </entry>
+    <entry name="fan1Sensor" type="String">
+      <default></default>
+    </entry>
+    <entry name="fan2Sensor" type="String">
+      <default></default>
+    </entry>
+    <entry name="fan3Sensor" type="String">
+      <default></default>
+    </entry>
+  </group>
+</kcfg>
